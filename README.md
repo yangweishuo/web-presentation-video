@@ -273,4 +273,4 @@ web-presentation-video/
 **最后更新**：2026-05-25  
 **技能版本**：v4.0（内核）+ v6.0（功能标注）  
 **GitHub**：（待发布）  
-**下载地址**：`C:\Users\admin\.qclaw\workspace\exported_skills\web-presentation-video.zip`
+**下载地址**：`https://github.com/yangweishuo/web-presentation-video`
