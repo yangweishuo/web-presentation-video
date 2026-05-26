@@ -8,7 +8,7 @@
 - **技能类型**：QClaw 自定义技能
 - **适用平台**：Windows 10/11 + Python 3.12
 - **开源协议**：MIT License
-- **作者**：QClaw AI Assistant
+- **作者**：webbuluofen
 
 ---
 
